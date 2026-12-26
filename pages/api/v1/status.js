@@ -1,5 +1,5 @@
 
-import database from "../../../infra/database.js";
+import database from "infra/database.js";
 
 export default async function status(request, response) {
   if (request.method !== "GET") {
